@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Checker</title>
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="icon" type="image/x-icon" href="favicon-v2.ico">
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+</head>
+<body>
+    <header>
+        <h1>Checker</h1>
+    </header>
+    <main>
+        <div class="form-group">
+            <label for="inputText">Enter text:</label>
+            <input type="text" id="inputText" style="width:100%;padding:0.5em;">
+        </div>
+        <div class="radio-group form-group">
+            <label><input type="radio" name="checkType" value="length" checked> Length</label>
+            <label><input type="radio" name="checkType" value="uppercase"> Upper case letters</label>
+            <label><input type="radio" name="checkType" value="lowercase"> Lower case letters</label>
+            <label><input type="radio" name="checkType" value="numbers"> Numbers</label>
+            <label><input type="radio" name="checkType" value="symbols"> Symbols</label>
+        </div>
+        <div>
+            <button id="checkBtn">Check</button>
+            <button id="resetBtn" type="button">Reset</button>
+        </div>
+        <div class="result" id="result"></div>
+    </main>
+    <footer>
+        &copy; 2024 Checker App<br
+        <p> Need help?</p><a href="https://www.instagram.com/ayhem___prvvv/">Click Me</a>
+    </footer>
+    <script>
+        const inputText = document.getElementById('inputText');
+        const checkBtn = document.getElementById('checkBtn');
+        const resetBtn = document.getElementById('resetBtn');
+        const resultDiv = document.getElementById('result');
+
+        checkBtn.addEventListener('click', () => {
+            const text = inputText.value;
+            const checkType = document.querySelector('input[name="checkType"]:checked').value;
+            let result = '';
+            switch (checkType) {
+                case 'length':
+                    result = `Length: ${text.length}`;
+                    break;
+                case 'uppercase':
+                    const upper = text.match(/[A-Z]/g);
+                    result = `Upper case letters: ${upper ? upper.length : 0}`;
+                    break;
+                case 'lowercase':
+                    const lower = text.match(/[a-z]/g);
+                    result = `Lower case letters: ${lower ? lower.length : 0}`;
+                    break;
+                case 'numbers':
+                    const nums = text.match(/[0-9]/g);
+                    result = `Numbers: ${nums ? nums.length : 0}`;
+                    break;
+                case 'symbols':
+                    const symbols = text.match(/[^a-zA-Z0-9]/g);
+                    result = `Symbols: ${symbols ? symbols.length : 0}`;
+                    break;
+            }
+            resultDiv.textContent = result;
+        });
+
+        resetBtn.addEventListener('click', () => {
+            inputText.value = '';
+            resultDiv.textContent = '';
+            document.querySelector('input[name="checkType"][value="length"]').checked = true;
+        });
+    </script>
+</body>
+</html>
