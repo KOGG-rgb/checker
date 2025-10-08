@@ -5,33 +5,33 @@ body {
     display: flex;
     flex-direction: column;
 }
-#checkBtn:hover{
+#checkBtn:hover{ 
     background-color: aqua;
-    color: red;
-    border: 2px double yellow;
-    font-weight: bold;
-    font-size: larger;
-    font-style: italic;
-    transition:1s ;
-}
-#resetBtn:hover{
-    background-color: aqua;
-    color: red;
-    border: 2px double yellow;
-    font-weight: bold;
-    font-size: larger;
-    font-style: italic;
-    transition:1s ;
-}
-#resetBtn{
-    background-color: firebrick;
-    color: whitesmoke;
-    border: 2px double darkblue;
-}
+    color: red; 
+    border: 2px double yellow; 
+    font-weight: bold; 
+    font-size: larger; 
+    font-style: italic; 
+    transition:1s ; 
+} 
+#resetBtn:hover{ 
+    background-color: aqua; 
+    color: red; 
+    border: 2px double yellow; 
+    font-weight: bold; 
+    font-size: larger; 
+    font-style: italic; 
+    transition:1s ; 
+} 
+#resetBtn{ 
+    background-color: firebrick; 
+    color: whitesmoke; 
+    border: 2px double darkblue; 
+} 
 #checkBtn{
     background-color: firebrick;
     color: whitesmoke;
-    border: 2px double darkblue;
+    border: 2px double darkblue; 
 }
 header, footer {
     background: #333;
@@ -58,11 +58,13 @@ main {
     flex-direction: column;
     gap: 0.5em;
     margin-bottom: 1em;
-    
+    background-color: firebrick;
+    color: whitesmoke;
+    border: 2px double darkblue; 
 }
-.radio-group:hover{
-    background-color: aqua;
-    color: red;
+.radio-group:hover {
+    background-color:aqua;
+    color:red;
     font-weight: bold;
     font-size: larger;
     font-style: italic;
