@@ -5,6 +5,34 @@ body {
     display: flex;
     flex-direction: column;
 }
+#checkBtn
+{
+    background-color: red;
+    color: red;
+}
+#checkBtn:hover
+{
+    background-color: aqua;
+    color: red;
+    font-weight: bold;
+    font-size: larger;
+    font-style: italic;
+    transition:1s ;
+}
+#resetBtn
+{
+    background-color: red;
+    color: red;
+}
+#resetBtn:hover
+{
+    background-color: aqua;
+    color: red;
+    font-weight: bold;
+    font-size: larger;
+    font-style: italic;
+    transition:1s ;
+}
 header, footer {
     background: #333;
     color: #fff;
@@ -41,4 +69,5 @@ button {
     margin-top: 1em;
     font-weight: bold;
     color: #333;
+
 }
