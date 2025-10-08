@@ -58,7 +58,14 @@ main {
     flex-direction: column;
     gap: 0.5em;
     margin-bottom: 1em;
+    background-color: aqua;
+    color: blueviolet;
+    font-weight: bold;
+    font-size: larger;
+    font-style: italic;
+    transition:1s ;
 }
+
 button {
     margin-right: 1em;
     padding: 0.5em 1em;
@@ -71,3 +78,4 @@ button {
     color: #333;
 
 }
+
